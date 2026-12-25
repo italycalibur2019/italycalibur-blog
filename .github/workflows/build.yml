@@ -18,15 +18,21 @@ jobs:
       - name: 检查
         uses: actions/checkout@v4
 
+      - name: 设置 pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 12.16.1
+
       - name: 设置 Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "24"
+          cache: pnpm
 
       - name: 安装依赖
         run: |
-          if [ -f package-lock.json ]; then
-            pnpm ci
+          if [ -f pnpm-lock.yaml ]; then
+            pnpm install --frozen-lockfile
           else
             pnpm install
           fi
