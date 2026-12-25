@@ -52,7 +52,6 @@ jobs:
           passphrase: ${{ secrets.PASSPHRASE }}
           port: ${{ secrets.PORT }}
           script: |
-          	# 请将 SITE_DIR 设置为你的站点目录
             SITE_DIR="/opt/1panel/apps/openresty/openresty/www/sites/blog.italycalibur.com/index"
             mkdir -p $SITE_DIR
             cd $SITE_DIR
