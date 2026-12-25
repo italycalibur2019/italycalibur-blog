@@ -21,12 +21,12 @@ jobs:
       - name: 设置 pnpm
         uses: pnpm/action-setup@v6
         with:
-          version: 12.16.1
+          version: 9.14.4
 
       - name: 设置 Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: "24"
+          node-version: "22"
           cache: pnpm
 
       - name: 安装依赖
