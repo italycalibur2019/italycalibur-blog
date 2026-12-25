@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Italycalibur Blog</title><description>基于 Astro 开发的静态个人博客</description><link>https://blog.italycalibur.com/</link><language>zh_CN</language><item><title>博客已切换到 Fuwari</title><link>https://blog.italycalibur.com/posts/hello-fuwari/</link><guid isPermaLink="true">https://blog.italycalibur.com/posts/hello-fuwari/</guid><description>博客主题已切换为 Fuwari，支持亮暗模式、站内搜索、文章目录和 RSS 等功能。</description><pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate><content:encoded>&lt;p&gt;博客主题已切换为 &lt;a href=&quot;https://github.com/saicaca/fuwari&quot;&gt;Fuwari&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;Fuwari 是一个基于 Astro 的静态博客模板，支持亮暗模式、站内搜索、文章目录和 RSS 等功能。&lt;/p&gt;
+&lt;p&gt;后续文章可以通过 &lt;code&gt;pnpm new-post &amp;lt;filename&amp;gt;&lt;/code&gt; 创建到 &lt;code&gt;src/content/posts/&lt;/code&gt; 中。&lt;/p&gt;
+</content:encoded></item></channel></rss>
